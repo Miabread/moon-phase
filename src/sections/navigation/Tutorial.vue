@@ -40,13 +40,14 @@ import { CircleQuestionMark } from 'lucide-vue-next';
                         at <Kbd>C:\Users\$USER\AppData\Local\RabbitSteel\SaveFile</Kbd>.
                     </p>
                     <p>
+                        You can now see your progress breakdown for 5 categories: trinket unlocks, rabbit clears,
+                        achievements, loot clears, and music unlocks.
+                    </p>
+                    <p>
                         All data is stored purely local and is not sent anywhere. You can also reset this data by using
                         the button on the bottom of the sidebar.
                     </p>
-                    <p>
-                        You can now see your progress breakdown for trinket unlocks, rabbit clears, achievements, loot
-                        clears, and music unlocks.
-                    </p>
+                    <p>This project was human made in about a month, no use of AI code or design.</p>
                 </DialogDescription>
             </DialogHeader>
         </DialogContent>

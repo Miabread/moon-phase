@@ -6,9 +6,11 @@ Online completion tracker for the game [Rabbit & Steel](https://store.steampower
 
 Use the button on the top of the sidebar to upload your `savefile.ini` and `unlockdata.ini` files. If using Windows, these are located at `C:\Users\$USER\AppData\Local\RabbitSteel\SaveFile`.
 
+You can now see your progress breakdown for 5 categories: trinket unlocks, rabbit clears, achievements, loot clears, and music unlocks.
+
 All data is stored purely local and is not sent anywhere. You can also reset this data by using the button on the bottom of the sidebar.
 
-You can now see your progress breakdown for trinket unlocks, rabbit clears, achievements, loot clears, and music unlocks.
+This project was human made in about a month, no use of AI code or design.
 
 ## Changelog
 
@@ -20,6 +22,12 @@ You can now see your progress breakdown for trinket unlocks, rabbit clears, achi
 | _Loot Clears_ | Optimize searching routines                                                        |
 | _Loot Clears_ | Improve loot sets (include their unlock status, conditions, and boss pity amounts) |
 | _Completion_  | Add section for global boss pity tracking                                          |
+
+### v1.2 (2026-12-21)
+
+|                 |                                               |
+| --------------- | --------------------------------------------- |
+| _Meta_          | Try improving SEO and Discord embeds          |
 
 ### v1.2 (2026-05-05)
 
